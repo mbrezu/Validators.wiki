@@ -14,3 +14,6 @@ This is a second test paragraph.
       C-->D;
 ```
 
+```typescript
+console.log("hello world");
+```
